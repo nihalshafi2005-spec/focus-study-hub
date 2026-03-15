@@ -91,7 +91,7 @@ export default function Market({ points, setPoints, activeTheme, setActiveTheme,
               </button>
             </div>
           );
-        })}
+        })}git
       </div>
     </div>
   );
